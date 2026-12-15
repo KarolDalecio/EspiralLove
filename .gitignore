@@ -1,0 +1,5 @@
+*.class
+frames/
+capture.png
+*.mp4
+*.gif
